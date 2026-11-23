@@ -683,7 +683,15 @@ def montar_comparativo(dados_novos, caminho_baseline):
     # 2) Migracao entre status (Em preparacao -> Contratados)
     prep_ant = base["carteiraEmPreparacao"]
     prep_atual = nc["projetos"]["status"]["emPreparacao"]["qtd"]
-    if d_contr > 0 and prep_atual < prep_ant:
+    canc_ant = base.get("carteiraACancelar")
+    canc_atual = nc["projetos"]["status"]["aCancelar"]["qtd"]
+    if prep_atual < prep_ant and canc_ant is not None and canc_atual > canc_ant:
+        destaques.append(
+            f"A carteira em preparação caiu de {br(prep_ant)} para {br(prep_atual)} propostas: "
+            f"parte avançou para a contratação e parte passou para a situação de cancelamento "
+            f"(propostas a cancelar: de {br(canc_ant)} para {br(canc_atual)})."
+        )
+    elif d_contr > 0 and prep_atual < prep_ant:
         destaques.append(
             f"A carteira em preparação caiu de {br(prep_ant)} "
             f"para {br(prep_atual)} propostas, confirmando o avanço "
@@ -767,9 +775,9 @@ def main():
     )
     parser.add_argument(
         "--baseline",
-        default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "baseline_2026-10-29.json"),
+        default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "baseline_2026-11-05.json"),
         help="Snapshot de referência FIXO usado nos painéis Evolução e Destaques "
-             "(padrão: baseline_2026-10-29.json, ao lado do script)."
+             "(padrão: baseline_2026-11-05.json, ao lado do script)."
     )
     args = parser.parse_args()
 

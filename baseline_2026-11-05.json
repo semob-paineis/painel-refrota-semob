@@ -1,0 +1,25 @@
+{
+  "_descricao": "Snapshot de referencia FIXO (05/11/2026) usado pelos paineis 'Evolucao' e 'Destaques do Periodo'. Os dois paineis comparam SEMPRE contra esta data. Para trocar a data de referencia (rebase), substitua este arquivo ou use --baseline.",
+  "data": "2026-11-05T16:28:53-03:00",
+  "propostasContratadas": {
+    "consolidado": 240,
+    "publico": 19,
+    "privado": 221
+  },
+  "veiculosContratados": 7380,
+  "investimentoContratado": 9029822417.72,
+  "propostasSelecionadas": 370,
+  "veiculosSelecionados": 15316,
+  "investimentoSelecionado": 20498563246.49,
+  "metaRealizado": 3415,
+  "carteiraEmPreparacao": 72,
+  "pctEletricosContratados": 14.2,
+  "rankingRegioesTop3": [
+    "Sudeste",
+    "Nordeste",
+    "Sul"
+  ],
+  "veiculosEntregues": 4938,
+  "carteiraACancelar": 12,
+  "carteiraCancelados": 46
+}

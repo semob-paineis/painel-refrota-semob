@@ -138,7 +138,7 @@ for k, nome in ((24, 'ônibus elétricos'), (25, 'ônibus Euro 6')):
         art = {'Norte':'no Norte','Nordeste':'no Nordeste','Centro-Oeste':'no Centro-Oeste','Sudeste':'no Sudeste','Sul':'no Sul'}[rg]
         casos.append((f"Quanto foi investido em {nome} {art}?", 'total', sum(g(r,21) * share(r,k) for r in rows if contratada(r) and r[7] == rg), 'inv'))
 # metas
-casos.append(("Quanto falta para a meta de veículos entregues?", 'meta', 5000 - (DADOS_JSON['consolidado']['veiculosEntregues']['eletricos'] + DADOS_JSON['consolidado']['veiculosEntregues']['euro6'] + DADOS_JSON['consolidado']['veiculosEntregues']['trilhos']), 'faltam'))
+casos.append(("Quanto falta para a meta de veículos entregues?", 'meta', max(0, 5000 - (DADOS_JSON['consolidado']['veiculosEntregues']['eletricos'] + DADOS_JSON['consolidado']['veiculosEntregues']['euro6'] + DADOS_JSON['consolidado']['veiculosEntregues']['trilhos'])), 'faltam'))
 casos.append(("Como está a meta de veículos selecionados em 2026?", 'meta', DADOS_JSON['consolidado']['meta2026']['realizado'], 'realizado'))
 
 async def main():
