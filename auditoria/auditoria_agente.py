@@ -105,7 +105,7 @@ for r in rows:
 casos.append(("Quais as cidades com mais veículos contratados?", 'ranking', {k:v for k,v in cid.items() if v>0}, None))
 prop = collections.defaultdict(float)
 for r in rows:
-    if contratada(r): prop[r[8]] += g(r,23)
+    if contratada(r): prop[str(r[8]).strip()] += g(r,23)
 casos.append(("Quais proponentes contrataram mais veículos?", 'ranking', {k:v for k,v in prop.items() if v>0}, None))
 
 

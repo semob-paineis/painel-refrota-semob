@@ -702,10 +702,31 @@ def montar_comparativo(dados_novos, caminho_baseline):
     d_sel = nc["projetos"]["selecionados"]["propostas"] - base["propostasSelecionadas"]
     if d_sel > 0:
         d_inv_sel = nc["projetos"]["selecionados"]["investimento"] - base["investimentoSelecionado"]
-        destaques.append(
-            f"Entraram {br(d_sel)} novas propostas selecionadas, elevando o investimento "
-            f"selecionado em {bi(d_inv_sel)}."
-        )
+        if d_sel == 1:
+            destaques.append(
+                f"Entrou 1 nova proposta selecionada, elevando o investimento "
+                f"selecionado em {bi(d_inv_sel)}."
+            )
+        else:
+            destaques.append(
+                f"Entraram {br(d_sel)} novas propostas selecionadas, elevando o investimento "
+                f"selecionado em {bi(d_inv_sel)}."
+            )
+
+    # 3b) Meta 2026 (veiculos selecionados no ano): variacao
+    if base.get("metaRealizado") is not None and nc.get("meta2026"):
+        m_ant = base["metaRealizado"]
+        m_atual = nc["meta2026"]["realizado"]
+        if m_atual > m_ant:
+            destaques.append(
+                f"A Meta 2026 avançou de {br(m_ant)} para {br(m_atual)} veículos selecionados "
+                f"({br(nc['meta2026']['percentual'] * 100, 1)}% da meta de {br(nc['meta2026']['meta'])})."
+            )
+        elif m_atual < m_ant:
+            destaques.append(
+                f"A Meta 2026 recuou de {br(m_ant)} para {br(m_atual)} veículos selecionados — "
+                f"vale conferir na base se houve reclassificação do ano da portaria ou cancelamento."
+            )
 
     # 4) Mudanca no ranking regional (top 3 por veiculos contratados)
     top_novo = [r["nome"] for r in sorted(nc["regioes"], key=lambda r: r["veiculos"], reverse=True)[:3]]
@@ -775,9 +796,9 @@ def main():
     )
     parser.add_argument(
         "--baseline",
-        default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "baseline_2026-11-05.json"),
+        default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "baseline_2026-11-23.json"),
         help="Snapshot de referência FIXO usado nos painéis Evolução e Destaques "
-             "(padrão: baseline_2026-11-05.json, ao lado do script)."
+             "(padrão: baseline_2026-11-23.json, ao lado do script)."
     )
     args = parser.parse_args()
 
