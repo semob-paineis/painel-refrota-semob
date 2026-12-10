@@ -2932,7 +2932,9 @@
             metaAtual = c.meta2026;
 
             // --- Donut "Projetos Selecionados": 3 segmentos ---
-            const desistencias = projetosAtuais.status.aCancelar.valor + projetosAtuais.status.cancelados.valor;
+            // Desistências do donut = a cancelar + cancelados da frente PÚBLICA (o donut abre a frente pública em Desistências x Selecionados ativos)
+            const stPub = DADOS.publico.projetos.status;
+            const desistencias = stPub.aCancelar.valor + stPub.cancelados.valor;
             const totalSel = projetosAtuais.selecionados.investimento;
             const selecionadosAtivo = projetosAtuais.frentePublico.investimento - desistencias;
             const privadoSel = projetosAtuais.frentePrivado.investimento;
@@ -2959,11 +2961,11 @@
             const legPriv = document.getElementById('legProjPrivadoSelecionado');
             if (legPriv) legPriv.textContent = `${fmtBi(projetosAtuais.frentePrivado.investimento)} · ${fmtInt(projetosAtuais.frentePrivado.propostas)} propostas`;
             const legDesist = document.getElementById('legDesistencias');
-            const desistProjetos = projetosAtuais.status.aCancelar.qtd + projetosAtuais.status.cancelados.qtd;
+            const desistProjetos = DADOS.publico.projetos.status.aCancelar.qtd + DADOS.publico.projetos.status.cancelados.qtd;
             if (legDesist) legDesist.textContent = `Desistências - ${fmtBi(desistencias)} · ${fmtInt(desistProjetos)} propostas`;
             const legSelAtivo = document.getElementById('legSelecionadosAtivo');
             const selAtivoProjetos = projetosAtuais.frentePublico.propostas - desistProjetos;
-            if (legSelAtivo) legSelAtivo.textContent = `Selecionados - ${fmtBi(selecionadosAtivo)} · ${fmtInt(selAtivoProjetos)} propostas`;
+            if (legSelAtivo) legSelAtivo.textContent = `Selecionados ativos - ${fmtBi(selecionadosAtivo)} · ${fmtInt(selAtivoProjetos)} propostas`;
 
             const contrPrivadoInv = sum(Object.values(DADOS.privado.ufsContratados));
             const contrPublicoInv = sum(Object.values(DADOS.publico.ufsContratados));
@@ -3635,8 +3637,8 @@
                                 const p = projetosAtuais;
                                 if (!p) return '';
 
-                                const aCancelar = p.status.aCancelar.valor;
-                                const cancelados = p.status.cancelados.valor;
+                                const aCancelar = DADOS.publico.projetos.status.aCancelar.valor;
+                                const cancelados = DADOS.publico.projetos.status.cancelados.valor;
                                 const desistencias = aCancelar + cancelados;
                                 const selecionadosAtivo = p.frentePublico.investimento - desistencias;
                                 const privadoSel = p.frentePrivado.investimento;
