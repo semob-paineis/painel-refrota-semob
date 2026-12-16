@@ -1,901 +1,900 @@
 {
-    "_meta": {
-        "gerado_em": "2026-12-08T11:41:39-03:00",
-        "planilha_origem": "Dados_Refrota_Contratações_08122026.xlsx",
-        "gerado_por": "gerar_dados.py",
-        "versao_estrutura": 2
+  "_meta": {
+    "gerado_em": "2026-12-16T16:06:38-03:00",
+    "planilha_origem": "Dados_Refrota_Contratações_16122026.xlsx",
+    "gerado_por": "gerar_dados.py",
+    "versao_estrutura": 2
+  },
+  "consolidado": {
+    "rotulo": "Consolidado",
+    "destaque": null,
+    "veiculos": {
+      "eletricos": 1050,
+      "euro6": 6629,
+      "trilhos": 47
     },
-    "consolidado": {
-        "rotulo": "Consolidado",
-        "destaque": null,
-        "veiculos": {
-            "eletricos": 1050,
-            "euro6": 6553,
-            "trilhos": 47
+    "veiculosSelecionados": {
+      "eletricos": 3129,
+      "euro6": 12375,
+      "trilhos": 47
+    },
+    "veiculosEntregues": {
+      "eletricos": 238,
+      "euro6": 5082,
+      "trilhos": 2
+    },
+    "regioes": [
+      {
+        "nome": "Norte",
+        "propostas": 9,
+        "veiculos": 519,
+        "investimento": 593350234.09
+      },
+      {
+        "nome": "Nordeste",
+        "propostas": 35,
+        "veiculos": 1515,
+        "investimento": 2122327139.52
+      },
+      {
+        "nome": "Centro-Oeste",
+        "propostas": 11,
+        "veiculos": 738,
+        "investimento": 532049975.18
+      },
+      {
+        "nome": "Sudeste",
+        "propostas": 142,
+        "veiculos": 4144,
+        "investimento": 4868463458.41
+      },
+      {
+        "nome": "Sul",
+        "propostas": 57,
+        "veiculos": 810,
+        "investimento": 1165253688.12
+      }
+    ],
+    "anos": [
+      {
+        "ano": 2023,
+        "propostas": 3,
+        "veiculos": 541,
+        "investimento": 1026595582
+      },
+      {
+        "ano": 2024,
+        "propostas": 43,
+        "veiculos": 1753,
+        "investimento": 3053735697.23
+      },
+      {
+        "ano": 2025,
+        "propostas": 120,
+        "veiculos": 2827,
+        "investimento": 2288259672.89
+      },
+      {
+        "ano": 2026,
+        "propostas": 88,
+        "veiculos": 2605,
+        "investimento": 2912853543.2
+      }
+    ],
+    "regioesSelecionados": [
+      {
+        "nome": "Norte",
+        "propostas": 17,
+        "veiculos": 1002,
+        "investimento": 1383943527.92
+      },
+      {
+        "nome": "Nordeste",
+        "propostas": 61,
+        "veiculos": 3419,
+        "investimento": 4755815301.13
+      },
+      {
+        "nome": "Centro-Oeste",
+        "propostas": 18,
+        "veiculos": 1495,
+        "investimento": 1296903953.45
+      },
+      {
+        "nome": "Sudeste",
+        "propostas": 197,
+        "veiculos": 7465,
+        "investimento": 9973217198.33
+      },
+      {
+        "nome": "Sul",
+        "propostas": 89,
+        "veiculos": 2170,
+        "investimento": 3306975806.37
+      }
+    ],
+    "anosSelecionados": [
+      {
+        "ano": 2023,
+        "propostas": 3,
+        "veiculos": 541,
+        "investimento": 1026595582
+      },
+      {
+        "ano": 2024,
+        "propostas": 110,
+        "veiculos": 6431,
+        "investimento": 11498574294.45
+      },
+      {
+        "ano": 2025,
+        "propostas": 157,
+        "veiculos": 4929,
+        "investimento": 4208755281.54
+      },
+      {
+        "ano": 2026,
+        "propostas": 112,
+        "veiculos": 3650,
+        "investimento": 3982930629.21
+      }
+    ],
+    "ufsContratados": {
+      "AC": 130264813,
+      "AL": 22909060,
+      "AP": 0,
+      "AM": 44855750,
+      "BA": 1207202667,
+      "CE": 34194450,
+      "DF": 356801184.18,
+      "ES": 375898068.95,
+      "GO": 129005041,
+      "MA": 22467500,
+      "MT": 46243750,
+      "MS": 0,
+      "MG": 957466715.62,
+      "PA": 366858232,
+      "PB": 47798300,
+      "PR": 387789888.97,
+      "PE": 541420642,
+      "PI": 192145413.21,
+      "RJ": 1270380115,
+      "RN": 0,
+      "RS": 659049011.4,
+      "RO": 41358282.09,
+      "RR": 10013157,
+      "SC": 118414787.75,
+      "SP": 2264718558.84,
+      "SE": 54189107.31,
+      "TO": 0
+    },
+    "ufsSelecionados": {
+      "AC": 158400000,
+      "AL": 370990000,
+      "AP": 271764454.4,
+      "AM": 70540350,
+      "BA": 2363765985.6,
+      "CE": 341600000,
+      "DF": 618034276.79,
+      "ES": 403241500,
+      "GO": 573489676.66,
+      "MA": 22467500,
+      "MT": 105380000,
+      "MS": 0,
+      "MG": 2239076650.5,
+      "PA": 632879223.52,
+      "PB": 331603105.01,
+      "PR": 1342232782.62,
+      "PE": 695942190,
+      "PI": 287485413.21,
+      "RJ": 3058615187,
+      "RN": 0,
+      "RS": 1606374361,
+      "RO": 47025000,
+      "RR": 12226500,
+      "SC": 358368662.75,
+      "SP": 4272283860.83,
+      "SE": 341961107.31,
+      "TO": 191108000
+    },
+    "entreguesRegioes": [
+      {
+        "nome": "Norte",
+        "total": 468,
+        "eletricos": 40,
+        "euro6": 428,
+        "trilhos": 0
+      },
+      {
+        "nome": "Nordeste",
+        "total": 839,
+        "eletricos": 0,
+        "euro6": 837,
+        "trilhos": 2
+      },
+      {
+        "nome": "Centro-Oeste",
+        "total": 470,
+        "eletricos": 0,
+        "euro6": 470,
+        "trilhos": 0
+      },
+      {
+        "nome": "Sudeste",
+        "total": 3057,
+        "eletricos": 198,
+        "euro6": 2859,
+        "trilhos": 0
+      },
+      {
+        "nome": "Sul",
+        "total": 488,
+        "eletricos": 0,
+        "euro6": 488,
+        "trilhos": 0
+      }
+    ],
+    "projetos": {
+      "selecionados": {
+        "propostas": 382,
+        "veiculos": 15551,
+        "investimento": 20716855787.2
+      },
+      "contratados": {
+        "propostas": 254,
+        "veiculos": 7726,
+        "investimento": 9281444495.32
+      },
+      "status": {
+        "contratados": {
+          "qtd": 254,
+          "veiculos": 7726,
+          "valor": 10583145279.53
         },
-        "veiculosSelecionados": {
-            "eletricos": 3129,
-            "euro6": 12232,
-            "trilhos": 47
+        "emPreparacao": {
+          "qtd": 57,
+          "veiculos": 3131,
+          "valor": 2513476051.41
         },
-        "veiculosEntregues": {
-            "eletricos": 238,
-            "euro6": 4910,
-            "trilhos": 2
+        "aCancelar": {
+          "qtd": 24,
+          "veiculos": 1687,
+          "valor": 2288129394.4
         },
-        "regioes": [
-            {
-                "nome": "Norte",
-                "propostas": 9,
-                "veiculos": 519,
-                "investimento": 593350234.09
-            },
-            {
-                "nome": "Nordeste",
-                "propostas": 33,
-                "veiculos": 1467,
-                "investimento": 2083696339.52
-            },
-            {
-                "nome": "Centro-Oeste",
-                "propostas": 11,
-                "veiculos": 738,
-                "investimento": 532183332.38
-            },
-            {
-                "nome": "Sudeste",
-                "propostas": 140,
-                "veiculos": 4127,
-                "investimento": 4853635858.41
-            },
-            {
-                "nome": "Sul",
-                "propostas": 56,
-                "veiculos": 799,
-                "investimento": 1155601001.12
-            }
-        ],
-        "anos": [
-            {
-                "ano": 2023,
-                "propostas": 3,
-                "veiculos": 541,
-                "investimento": 1026595582
-            },
-            {
-                "ano": 2024,
-                "propostas": 43,
-                "veiculos": 1753,
-                "investimento": 3053735697.23
-            },
-            {
-                "ano": 2025,
-                "propostas": 119,
-                "veiculos": 2820,
-                "investimento": 2282580930.09
-            },
-            {
-                "ano": 2026,
-                "propostas": 84,
-                "veiculos": 2536,
-                "investimento": 2855554556.2
-            }
-        ],
-        "regioesSelecionados": [
-            {
-                "nome": "Norte",
-                "propostas": 17,
-                "veiculos": 1002,
-                "investimento": 1383943527.92
-            },
-            {
-                "nome": "Nordeste",
-                "propostas": 61,
-                "veiculos": 3419,
-                "investimento": 4755815301.13
-            },
-            {
-                "nome": "Centro-Oeste",
-                "propostas": 17,
-                "veiculos": 1475,
-                "investimento": 1278193323.45
-            },
-            {
-                "nome": "Sudeste",
-                "propostas": 197,
-                "veiculos": 7465,
-                "investimento": 9973217198.33
-            },
-            {
-                "nome": "Sul",
-                "propostas": 81,
-                "veiculos": 2047,
-                "investimento": 3195928195.66
-            }
-        ],
-        "anosSelecionados": [
-            {
-                "ano": 2023,
-                "propostas": 3,
-                "veiculos": 541,
-                "investimento": 1026595582
-            },
-            {
-                "ano": 2024,
-                "propostas": 110,
-                "veiculos": 6431,
-                "investimento": 11498574294.45
-            },
-            {
-                "ano": 2025,
-                "propostas": 157,
-                "veiculos": 4929,
-                "investimento": 4208755281.54
-            },
-            {
-                "ano": 2026,
-                "propostas": 103,
-                "veiculos": 3507,
-                "investimento": 3853172388.5
-            }
-        ],
-        "ufsContratados": {
-            "AC": 130264813,
-            "AL": 22909060,
-            "AP": 0,
-            "AM": 44855750,
-            "BA": 1176612667,
-            "CE": 34194450,
-            "DF": 356801184.18,
-            "ES": 370085968.95,
-            "GO": 129138398.2,
-            "MA": 22467500,
-            "MT": 46243750,
-            "MS": 0,
-            "MG": 957466715.62,
-            "PA": 366858232,
-            "PB": 47798300,
-            "PR": 387789888.97,
-            "PE": 533379842,
-            "PI": 192145413.21,
-            "RJ": 1261364615,
-            "RN": 0,
-            "RS": 649396324.4,
-            "RO": 41358282.09,
-            "RR": 10013157,
-            "SC": 118414787.75,
-            "SP": 2264718558.84,
-            "SE": 54189107.31,
-            "TO": 0
-        },
-        "ufsSelecionados": {
-            "AC": 158400000,
-            "AL": 370990000,
-            "AP": 271764454.4,
-            "AM": 70540350,
-            "BA": 2363765985.6,
-            "CE": 341600000,
-            "DF": 618034276.79,
-            "ES": 403241500,
-            "GO": 554779046.66,
-            "MA": 22467500,
-            "MT": 105380000,
-            "MS": 0,
-            "MG": 2239076650.5,
-            "PA": 632879223.52,
-            "PB": 331603105.01,
-            "PR": 1320688462.41,
-            "PE": 695942190,
-            "PI": 287485413.21,
-            "RJ": 3058615187,
-            "RN": 0,
-            "RS": 1516871070.5,
-            "RO": 47025000,
-            "RR": 12226500,
-            "SC": 358368662.75,
-            "SP": 4272283860.83,
-            "SE": 341961107.31,
-            "TO": 191108000
-        },
-        "entreguesRegioes": [
-            {
-                "nome": "Norte",
-                "total": 468,
-                "eletricos": 40,
-                "euro6": 428,
-                "trilhos": 0
-            },
-            {
-                "nome": "Nordeste",
-                "total": 829,
-                "eletricos": 0,
-                "euro6": 827,
-                "trilhos": 2
-            },
-            {
-                "nome": "Centro-Oeste",
-                "total": 470,
-                "eletricos": 0,
-                "euro6": 470,
-                "trilhos": 0
-            },
-            {
-                "nome": "Sudeste",
-                "total": 2920,
-                "eletricos": 198,
-                "euro6": 2722,
-                "trilhos": 0
-            },
-            {
-                "nome": "Sul",
-                "total": 463,
-                "eletricos": 0,
-                "euro6": 463,
-                "trilhos": 0
-            }
-        ],
-        "projetos": {
-            "selecionados": {
-                "propostas": 373,
-                "veiculos": 15408,
-                "investimento": 20587097546.49
-            },
-            "contratados": {
-                "propostas": 249,
-                "veiculos": 7650,
-                "investimento": 9218466765.52
-            },
-            "status": {
-                "contratados": {
-                    "qtd": 249,
-                    "veiculos": 7650,
-                    "valor": 10494778882.53
-                },
-                "emPreparacao": {
-                    "qtd": 52,
-                    "veiculos": 2971,
-                    "valor": 2402084207.7
-                },
-                "aCancelar": {
-                    "qtd": 25,
-                    "veiculos": 1780,
-                    "valor": 2358129394.4
-                },
-                "cancelados": {
-                    "qtd": 47,
-                    "veiculos": 3007,
-                    "valor": 5332105061.86
-                }
-            },
-            "frentePublico": {
-                "propostas": 84,
-                "investimento": 12264038788.67
-            },
-            "frentePrivado": {
-                "propostas": 289,
-                "investimento": 8323058757.82
-            }
-        },
-        "meta2026": {
-            "meta": 5000,
-            "realizado": 3507,
-            "percentual": 0.7014
+        "cancelados": {
+          "qtd": 47,
+          "veiculos": 3007,
+          "valor": 5332105061.86
         }
+      },
+      "frentePublico": {
+        "propostas": 84,
+        "investimento": 12264038788.67
+      },
+      "frentePrivado": {
+        "propostas": 298,
+        "investimento": 8452816998.53
+      }
     },
-    "publico": {
-        "rotulo": "Refrota Público",
-        "destaque": 0,
-        "veiculos": {
-            "eletricos": 454,
-            "euro6": 1248,
-            "trilhos": 47
-        },
-        "veiculosSelecionados": {
-            "eletricos": 2412,
-            "euro6": 4019,
-            "trilhos": 47
-        },
-        "veiculosEntregues": {
-            "eletricos": 40,
-            "euro6": 757,
-            "trilhos": 2
-        },
-        "regioes": [
-            {
-                "nome": "Norte",
-                "propostas": 2,
-                "veiculos": 316,
-                "investimento": 433858232
-            },
-            {
-                "nome": "Nordeste",
-                "propostas": 7,
-                "veiculos": 742,
-                "investimento": 1522414065.21
-            },
-            {
-                "nome": "Centro-Oeste",
-                "propostas": 0,
-                "veiculos": 0,
-                "investimento": 0
-            },
-            {
-                "nome": "Sudeste",
-                "propostas": 8,
-                "veiculos": 587,
-                "investimento": 1392959817
-            },
-            {
-                "nome": "Sul",
-                "propostas": 2,
-                "veiculos": 104,
-                "investimento": 463397487
-            }
-        ],
-        "anos": [
-            {
-                "ano": 2023,
-                "propostas": 2,
-                "veiculos": 519,
-                "investimento": 1012789232
-            },
-            {
-                "ano": 2024,
-                "propostas": 14,
-                "veiculos": 875,
-                "investimento": 2290571717.21
-            },
-            {
-                "ano": 2025,
-                "propostas": 0,
-                "veiculos": 0,
-                "investimento": 0
-            },
-            {
-                "ano": 2026,
-                "propostas": 3,
-                "veiculos": 355,
-                "investimento": 509268652
-            }
-        ],
-        "regioesSelecionados": [
-            {
-                "nome": "Norte",
-                "propostas": 8,
-                "veiculos": 766,
-                "investimento": 1185751677.92
-            },
-            {
-                "nome": "Nordeste",
-                "propostas": 27,
-                "veiculos": 2154,
-                "investimento": 3780566468.22
-            },
-            {
-                "nome": "Centro-Oeste",
-                "propostas": 3,
-                "veiculos": 100,
-                "investimento": 118620000
-            },
-            {
-                "nome": "Sudeste",
-                "propostas": 31,
-                "veiculos": 2549,
-                "investimento": 5105336132.53
-            },
-            {
-                "nome": "Sul",
-                "propostas": 15,
-                "veiculos": 909,
-                "investimento": 2073764510
-            }
-        ],
-        "anosSelecionados": [
-            {
-                "ano": 2023,
-                "propostas": 2,
-                "veiculos": 519,
-                "investimento": 1012789232
-            },
-            {
-                "ano": 2024,
-                "propostas": 77,
-                "veiculos": 5379,
-                "investimento": 10576249556.67
-            },
-            {
-                "ano": 2025,
-                "propostas": 0,
-                "veiculos": 0,
-                "investimento": 0
-            },
-            {
-                "ano": 2026,
-                "propostas": 5,
-                "veiculos": 580,
-                "investimento": 675000000
-            }
-        ],
-        "ufsContratados": {
-            "AC": 67000000,
-            "AL": 0,
-            "AP": 0,
-            "AM": 0,
-            "BA": 975000000,
-            "CE": 0,
-            "DF": 0,
-            "ES": 150000000,
-            "GO": 0,
-            "MA": 0,
-            "MT": 0,
-            "MS": 0,
-            "MG": 412376817,
-            "PA": 366858232,
-            "PB": 0,
-            "PR": 0,
-            "PE": 319268652,
-            "PI": 192145413.21,
-            "RJ": 741271000,
-            "RN": 0,
-            "RS": 463397487,
-            "RO": 0,
-            "RR": 0,
-            "SC": 0,
-            "SP": 89312000,
-            "SE": 36000000,
-            "TO": 0
-        },
-        "ufsSelecionados": {
-            "AC": 90000000,
-            "AL": 345340000,
-            "AP": 271764454.4,
-            "AM": 0,
-            "BA": 2083988000,
-            "CE": 220000000,
-            "DF": 0,
-            "ES": 150000000,
-            "GO": 80120000,
-            "MA": 0,
-            "MT": 38500000,
-            "MS": 0,
-            "MG": 1244616817,
-            "PA": 632879223.52,
-            "PB": 252413055.01,
-            "PR": 761061939,
-            "PE": 460000000,
-            "PI": 287485413.21,
-            "RJ": 2051970923.75,
-            "RN": 0,
-            "RS": 1084279571,
-            "RO": 0,
-            "RR": 0,
-            "SC": 228423000,
-            "SP": 1658748391.78,
-            "SE": 131340000,
-            "TO": 191108000
-        },
-        "entreguesRegioes": [
-            {
-                "nome": "Norte",
-                "total": 265,
-                "eletricos": 40,
-                "euro6": 225,
-                "trilhos": 0
-            },
-            {
-                "nome": "Nordeste",
-                "total": 151,
-                "eletricos": 0,
-                "euro6": 149,
-                "trilhos": 2
-            },
-            {
-                "nome": "Centro-Oeste",
-                "total": 0,
-                "eletricos": 0,
-                "euro6": 0,
-                "trilhos": 0
-            },
-            {
-                "nome": "Sudeste",
-                "total": 383,
-                "eletricos": 0,
-                "euro6": 383,
-                "trilhos": 0
-            },
-            {
-                "nome": "Sul",
-                "total": 0,
-                "eletricos": 0,
-                "euro6": 0,
-                "trilhos": 0
-            }
-        ],
-        "projetos": {
-            "selecionados": {
-                "propostas": 84,
-                "veiculos": 6478,
-                "investimento": 12264038788.67
-            },
-            "contratados": {
-                "propostas": 19,
-                "veiculos": 1749,
-                "investimento": 3812629601.21
-            },
-            "status": {
-                "contratados": {
-                    "qtd": 19,
-                    "veiculos": 1749,
-                    "valor": 3836360949.21
-                },
-                "emPreparacao": {
-                    "qtd": 7,
-                    "veiculos": 529,
-                    "valor": 1210340000
-                },
-                "aCancelar": {
-                    "qtd": 11,
-                    "veiculos": 1193,
-                    "valor": 1885232777.6
-                },
-                "cancelados": {
-                    "qtd": 47,
-                    "veiculos": 3007,
-                    "valor": 5332105061.86
-                }
-            },
-            "frentePublico": {
-                "propostas": 84,
-                "investimento": 12264038788.67
-            },
-            "frentePrivado": {
-                "propostas": 289,
-                "investimento": 8323058757.82
-            }
-        },
-        "meta2026": {
-            "meta": 5000,
-            "realizado": 580,
-            "percentual": 0.116
-        }
-    },
-    "privado": {
-        "rotulo": "Refrota Privado",
-        "destaque": 1,
-        "veiculos": {
-            "eletricos": 596,
-            "euro6": 5305,
-            "trilhos": 0
-        },
-        "veiculosSelecionados": {
-            "eletricos": 717,
-            "euro6": 8213,
-            "trilhos": 0
-        },
-        "veiculosEntregues": {
-            "eletricos": 198,
-            "euro6": 4153,
-            "trilhos": 0
-        },
-        "regioes": [
-            {
-                "nome": "Norte",
-                "propostas": 7,
-                "veiculos": 203,
-                "investimento": 159492002.09
-            },
-            {
-                "nome": "Nordeste",
-                "propostas": 26,
-                "veiculos": 725,
-                "investimento": 561282274.31
-            },
-            {
-                "nome": "Centro-Oeste",
-                "propostas": 11,
-                "veiculos": 738,
-                "investimento": 532183332.38
-            },
-            {
-                "nome": "Sudeste",
-                "propostas": 132,
-                "veiculos": 3540,
-                "investimento": 3460676041.41
-            },
-            {
-                "nome": "Sul",
-                "propostas": 54,
-                "veiculos": 695,
-                "investimento": 692203514.12
-            }
-        ],
-        "anos": [
-            {
-                "ano": 2023,
-                "propostas": 1,
-                "veiculos": 22,
-                "investimento": 13806350
-            },
-            {
-                "ano": 2024,
-                "propostas": 29,
-                "veiculos": 878,
-                "investimento": 763163980.02
-            },
-            {
-                "ano": 2025,
-                "propostas": 119,
-                "veiculos": 2820,
-                "investimento": 2282580930.09
-            },
-            {
-                "ano": 2026,
-                "propostas": 81,
-                "veiculos": 2181,
-                "investimento": 2346285904.2
-            }
-        ],
-        "regioesSelecionados": [
-            {
-                "nome": "Norte",
-                "propostas": 9,
-                "veiculos": 236,
-                "investimento": 198191850
-            },
-            {
-                "nome": "Nordeste",
-                "propostas": 34,
-                "veiculos": 1265,
-                "investimento": 975248832.91
-            },
-            {
-                "nome": "Centro-Oeste",
-                "propostas": 14,
-                "veiculos": 1375,
-                "investimento": 1159573323.45
-            },
-            {
-                "nome": "Sudeste",
-                "propostas": 166,
-                "veiculos": 4916,
-                "investimento": 4867881065.8
-            },
-            {
-                "nome": "Sul",
-                "propostas": 66,
-                "veiculos": 1138,
-                "investimento": 1122163685.66
-            }
-        ],
-        "anosSelecionados": [
-            {
-                "ano": 2023,
-                "propostas": 1,
-                "veiculos": 22,
-                "investimento": 13806350
-            },
-            {
-                "ano": 2024,
-                "propostas": 33,
-                "veiculos": 1052,
-                "investimento": 922324737.78
-            },
-            {
-                "ano": 2025,
-                "propostas": 157,
-                "veiculos": 4929,
-                "investimento": 4208755281.54
-            },
-            {
-                "ano": 2026,
-                "propostas": 98,
-                "veiculos": 2927,
-                "investimento": 3178172388.5
-            }
-        ],
-        "ufsContratados": {
-            "AC": 63264813,
-            "AL": 22909060,
-            "AP": 0,
-            "AM": 44855750,
-            "BA": 201612667,
-            "CE": 34194450,
-            "DF": 356801184.18,
-            "ES": 220085968.95,
-            "GO": 129138398.2,
-            "MA": 22467500,
-            "MT": 46243750,
-            "MS": 0,
-            "MG": 545089898.62,
-            "PA": 0,
-            "PB": 47798300,
-            "PR": 387789888.97,
-            "PE": 214111190,
-            "PI": 0,
-            "RJ": 520093615,
-            "RN": 0,
-            "RS": 185998837.4,
-            "RO": 41358282.09,
-            "RR": 10013157,
-            "SC": 118414787.75,
-            "SP": 2175406558.84,
-            "SE": 18189107.31,
-            "TO": 0
-        },
-        "ufsSelecionados": {
-            "AC": 68400000,
-            "AL": 25650000,
-            "AP": 0,
-            "AM": 70540350,
-            "BA": 279777985.6,
-            "CE": 121600000,
-            "DF": 618034276.79,
-            "ES": 253241500,
-            "GO": 474659046.66,
-            "MA": 22467500,
-            "MT": 66880000,
-            "MS": 0,
-            "MG": 994459833.5,
-            "PA": 0,
-            "PB": 79190050,
-            "PR": 559626523.41,
-            "PE": 235942190,
-            "PI": 0,
-            "RJ": 1006644263.25,
-            "RN": 0,
-            "RS": 432591499.5,
-            "RO": 47025000,
-            "RR": 12226500,
-            "SC": 129945662.75,
-            "SP": 2613535469.05,
-            "SE": 210621107.31,
-            "TO": 0
-        },
-        "entreguesRegioes": [
-            {
-                "nome": "Norte",
-                "total": 203,
-                "eletricos": 0,
-                "euro6": 203,
-                "trilhos": 0
-            },
-            {
-                "nome": "Nordeste",
-                "total": 678,
-                "eletricos": 0,
-                "euro6": 678,
-                "trilhos": 0
-            },
-            {
-                "nome": "Centro-Oeste",
-                "total": 470,
-                "eletricos": 0,
-                "euro6": 470,
-                "trilhos": 0
-            },
-            {
-                "nome": "Sudeste",
-                "total": 2537,
-                "eletricos": 198,
-                "euro6": 2339,
-                "trilhos": 0
-            },
-            {
-                "nome": "Sul",
-                "total": 463,
-                "eletricos": 0,
-                "euro6": 463,
-                "trilhos": 0
-            }
-        ],
-        "projetos": {
-            "selecionados": {
-                "propostas": 289,
-                "veiculos": 8930,
-                "investimento": 8323058757.82
-            },
-            "contratados": {
-                "propostas": 230,
-                "veiculos": 5901,
-                "investimento": 5405837164.31
-            },
-            "status": {
-                "contratados": {
-                    "qtd": 230,
-                    "veiculos": 5901,
-                    "valor": 6658417933.32
-                },
-                "emPreparacao": {
-                    "qtd": 45,
-                    "veiculos": 2442,
-                    "valor": 1191744207.7
-                },
-                "aCancelar": {
-                    "qtd": 14,
-                    "veiculos": 587,
-                    "valor": 472896616.8
-                },
-                "cancelados": {
-                    "qtd": 0,
-                    "veiculos": 0,
-                    "valor": 0
-                }
-            },
-            "frentePublico": {
-                "propostas": 84,
-                "investimento": 12264038788.67
-            },
-            "frentePrivado": {
-                "propostas": 289,
-                "investimento": 8323058757.82
-            }
-        },
-        "meta2026": {
-            "meta": 5000,
-            "realizado": 2927,
-            "percentual": 0.5854
-        }
-    },
-    "_comparativo": {
-        "dataAnterior": "2026-11-23T14:30:31-03:00",
-        "dataAtual": "2026-12-08T11:41:39-03:00",
-        "metricas": [
-            {
-                "rotulo": "Propostas contratadas",
-                "formato": "int",
-                "anterior": 244,
-                "atual": 249
-            },
-            {
-                "rotulo": "Veículos contratados",
-                "formato": "int",
-                "anterior": 7549,
-                "atual": 7650
-            },
-            {
-                "rotulo": "Veículos entregues",
-                "formato": "int",
-                "anterior": 5027,
-                "atual": 5150
-            },
-            {
-                "rotulo": "Investimento contratado",
-                "formato": "moeda",
-                "anterior": 9119977479.52,
-                "atual": 9218466765.52
-            },
-            {
-                "rotulo": "Propostas selecionadas",
-                "formato": "int",
-                "anterior": 372,
-                "atual": 373
-            },
-            {
-                "rotulo": "Veículos selecionados",
-                "formato": "int",
-                "anterior": 15368,
-                "atual": 15408
-            },
-            {
-                "rotulo": "Investimento selecionado",
-                "formato": "moeda",
-                "anterior": 20556507546.49,
-                "atual": 20587097546.49
-            },
-            {
-                "rotulo": "Meta 2026 (veículos)",
-                "formato": "int",
-                "anterior": 3467,
-                "atual": 3507
-            }
-        ],
-        "destaques": [
-            "Foram registradas 5 novas contratações — 5 na Refrota Privado, somando 101 veículos e R$ 0,10 bilhão em investimento.",
-            "Foram entregues 123 veículos no período, elevando o total de entregas de 5.027 para 5.150.",
-            "A carteira em preparação caiu de 56 para 52 propostas, confirmando o avanço de propostas já selecionadas para a fase de contratação.",
-            "Entrou 1 nova proposta selecionada, elevando o investimento selecionado em R$ 0,03 bilhão.",
-            "A Meta 2026 avançou de 3.467 para 3.507 veículos selecionados (70,1% da meta de 5.000).",
-            "A participação de ônibus elétricos na frota contratada recuou de 13,9% para 13,7%."
-        ]
+    "meta2026": {
+      "meta": 5000,
+      "realizado": 3650,
+      "percentual": 0.73
     }
+  },
+  "publico": {
+    "rotulo": "Refrota Público",
+    "destaque": 0,
+    "veiculos": {
+      "eletricos": 454,
+      "euro6": 1248,
+      "trilhos": 47
+    },
+    "veiculosSelecionados": {
+      "eletricos": 2412,
+      "euro6": 4019,
+      "trilhos": 47
+    },
+    "veiculosEntregues": {
+      "eletricos": 40,
+      "euro6": 757,
+      "trilhos": 2
+    },
+    "regioes": [
+      {
+        "nome": "Norte",
+        "propostas": 2,
+        "veiculos": 316,
+        "investimento": 433858232
+      },
+      {
+        "nome": "Nordeste",
+        "propostas": 7,
+        "veiculos": 742,
+        "investimento": 1522414065.21
+      },
+      {
+        "nome": "Centro-Oeste",
+        "propostas": 0,
+        "veiculos": 0,
+        "investimento": 0
+      },
+      {
+        "nome": "Sudeste",
+        "propostas": 8,
+        "veiculos": 587,
+        "investimento": 1392959817
+      },
+      {
+        "nome": "Sul",
+        "propostas": 2,
+        "veiculos": 104,
+        "investimento": 463397487
+      }
+    ],
+    "anos": [
+      {
+        "ano": 2023,
+        "propostas": 2,
+        "veiculos": 519,
+        "investimento": 1012789232
+      },
+      {
+        "ano": 2024,
+        "propostas": 14,
+        "veiculos": 875,
+        "investimento": 2290571717.21
+      },
+      {
+        "ano": 2025,
+        "propostas": 0,
+        "veiculos": 0,
+        "investimento": 0
+      },
+      {
+        "ano": 2026,
+        "propostas": 3,
+        "veiculos": 355,
+        "investimento": 509268652
+      }
+    ],
+    "regioesSelecionados": [
+      {
+        "nome": "Norte",
+        "propostas": 8,
+        "veiculos": 766,
+        "investimento": 1185751677.92
+      },
+      {
+        "nome": "Nordeste",
+        "propostas": 27,
+        "veiculos": 2154,
+        "investimento": 3780566468.22
+      },
+      {
+        "nome": "Centro-Oeste",
+        "propostas": 3,
+        "veiculos": 100,
+        "investimento": 118620000
+      },
+      {
+        "nome": "Sudeste",
+        "propostas": 31,
+        "veiculos": 2549,
+        "investimento": 5105336132.53
+      },
+      {
+        "nome": "Sul",
+        "propostas": 15,
+        "veiculos": 909,
+        "investimento": 2073764510
+      }
+    ],
+    "anosSelecionados": [
+      {
+        "ano": 2023,
+        "propostas": 2,
+        "veiculos": 519,
+        "investimento": 1012789232
+      },
+      {
+        "ano": 2024,
+        "propostas": 77,
+        "veiculos": 5379,
+        "investimento": 10576249556.67
+      },
+      {
+        "ano": 2025,
+        "propostas": 0,
+        "veiculos": 0,
+        "investimento": 0
+      },
+      {
+        "ano": 2026,
+        "propostas": 5,
+        "veiculos": 580,
+        "investimento": 675000000
+      }
+    ],
+    "ufsContratados": {
+      "AC": 67000000,
+      "AL": 0,
+      "AP": 0,
+      "AM": 0,
+      "BA": 975000000,
+      "CE": 0,
+      "DF": 0,
+      "ES": 150000000,
+      "GO": 0,
+      "MA": 0,
+      "MT": 0,
+      "MS": 0,
+      "MG": 412376817,
+      "PA": 366858232,
+      "PB": 0,
+      "PR": 0,
+      "PE": 319268652,
+      "PI": 192145413.21,
+      "RJ": 741271000,
+      "RN": 0,
+      "RS": 463397487,
+      "RO": 0,
+      "RR": 0,
+      "SC": 0,
+      "SP": 89312000,
+      "SE": 36000000,
+      "TO": 0
+    },
+    "ufsSelecionados": {
+      "AC": 90000000,
+      "AL": 345340000,
+      "AP": 271764454.4,
+      "AM": 0,
+      "BA": 2083988000,
+      "CE": 220000000,
+      "DF": 0,
+      "ES": 150000000,
+      "GO": 80120000,
+      "MA": 0,
+      "MT": 38500000,
+      "MS": 0,
+      "MG": 1244616817,
+      "PA": 632879223.52,
+      "PB": 252413055.01,
+      "PR": 761061939,
+      "PE": 460000000,
+      "PI": 287485413.21,
+      "RJ": 2051970923.75,
+      "RN": 0,
+      "RS": 1084279571,
+      "RO": 0,
+      "RR": 0,
+      "SC": 228423000,
+      "SP": 1658748391.78,
+      "SE": 131340000,
+      "TO": 191108000
+    },
+    "entreguesRegioes": [
+      {
+        "nome": "Norte",
+        "total": 265,
+        "eletricos": 40,
+        "euro6": 225,
+        "trilhos": 0
+      },
+      {
+        "nome": "Nordeste",
+        "total": 151,
+        "eletricos": 0,
+        "euro6": 149,
+        "trilhos": 2
+      },
+      {
+        "nome": "Centro-Oeste",
+        "total": 0,
+        "eletricos": 0,
+        "euro6": 0,
+        "trilhos": 0
+      },
+      {
+        "nome": "Sudeste",
+        "total": 383,
+        "eletricos": 0,
+        "euro6": 383,
+        "trilhos": 0
+      },
+      {
+        "nome": "Sul",
+        "total": 0,
+        "eletricos": 0,
+        "euro6": 0,
+        "trilhos": 0
+      }
+    ],
+    "projetos": {
+      "selecionados": {
+        "propostas": 84,
+        "veiculos": 6478,
+        "investimento": 12264038788.67
+      },
+      "contratados": {
+        "propostas": 19,
+        "veiculos": 1749,
+        "investimento": 3812629601.21
+      },
+      "status": {
+        "contratados": {
+          "qtd": 19,
+          "veiculos": 1749,
+          "valor": 3836360949.21
+        },
+        "emPreparacao": {
+          "qtd": 8,
+          "veiculos": 622,
+          "valor": 1280340000
+        },
+        "aCancelar": {
+          "qtd": 10,
+          "veiculos": 1100,
+          "valor": 1815232777.6
+        },
+        "cancelados": {
+          "qtd": 47,
+          "veiculos": 3007,
+          "valor": 5332105061.86
+        }
+      },
+      "frentePublico": {
+        "propostas": 84,
+        "investimento": 12264038788.67
+      },
+      "frentePrivado": {
+        "propostas": 298,
+        "investimento": 8452816998.53
+      }
+    },
+    "meta2026": {
+      "meta": 5000,
+      "realizado": 580,
+      "percentual": 0.116
+    }
+  },
+  "privado": {
+    "rotulo": "Refrota Privado",
+    "destaque": 1,
+    "veiculos": {
+      "eletricos": 596,
+      "euro6": 5381,
+      "trilhos": 0
+    },
+    "veiculosSelecionados": {
+      "eletricos": 717,
+      "euro6": 8356,
+      "trilhos": 0
+    },
+    "veiculosEntregues": {
+      "eletricos": 198,
+      "euro6": 4325,
+      "trilhos": 0
+    },
+    "regioes": [
+      {
+        "nome": "Norte",
+        "propostas": 7,
+        "veiculos": 203,
+        "investimento": 159492002.09
+      },
+      {
+        "nome": "Nordeste",
+        "propostas": 28,
+        "veiculos": 773,
+        "investimento": 599913074.31
+      },
+      {
+        "nome": "Centro-Oeste",
+        "propostas": 11,
+        "veiculos": 738,
+        "investimento": 532049975.18
+      },
+      {
+        "nome": "Sudeste",
+        "propostas": 134,
+        "veiculos": 3557,
+        "investimento": 3475503641.41
+      },
+      {
+        "nome": "Sul",
+        "propostas": 55,
+        "veiculos": 706,
+        "investimento": 701856201.12
+      }
+    ],
+    "anos": [
+      {
+        "ano": 2023,
+        "propostas": 1,
+        "veiculos": 22,
+        "investimento": 13806350
+      },
+      {
+        "ano": 2024,
+        "propostas": 29,
+        "veiculos": 878,
+        "investimento": 763163980.02
+      },
+      {
+        "ano": 2025,
+        "propostas": 120,
+        "veiculos": 2827,
+        "investimento": 2288259672.89
+      },
+      {
+        "ano": 2026,
+        "propostas": 85,
+        "veiculos": 2250,
+        "investimento": 2403584891.2
+      }
+    ],
+    "regioesSelecionados": [
+      {
+        "nome": "Norte",
+        "propostas": 9,
+        "veiculos": 236,
+        "investimento": 198191850
+      },
+      {
+        "nome": "Nordeste",
+        "propostas": 34,
+        "veiculos": 1265,
+        "investimento": 975248832.91
+      },
+      {
+        "nome": "Centro-Oeste",
+        "propostas": 15,
+        "veiculos": 1395,
+        "investimento": 1178283953.45
+      },
+      {
+        "nome": "Sudeste",
+        "propostas": 166,
+        "veiculos": 4916,
+        "investimento": 4867881065.8
+      },
+      {
+        "nome": "Sul",
+        "propostas": 74,
+        "veiculos": 1261,
+        "investimento": 1233211296.37
+      }
+    ],
+    "anosSelecionados": [
+      {
+        "ano": 2023,
+        "propostas": 1,
+        "veiculos": 22,
+        "investimento": 13806350
+      },
+      {
+        "ano": 2024,
+        "propostas": 33,
+        "veiculos": 1052,
+        "investimento": 922324737.78
+      },
+      {
+        "ano": 2025,
+        "propostas": 157,
+        "veiculos": 4929,
+        "investimento": 4208755281.54
+      },
+      {
+        "ano": 2026,
+        "propostas": 107,
+        "veiculos": 3070,
+        "investimento": 3307930629.21
+      }
+    ],
+    "ufsContratados": {
+      "AC": 63264813,
+      "AL": 22909060,
+      "AP": 0,
+      "AM": 44855750,
+      "BA": 232202667,
+      "CE": 34194450,
+      "DF": 356801184.18,
+      "ES": 225898068.95,
+      "GO": 129005041,
+      "MA": 22467500,
+      "MT": 46243750,
+      "MS": 0,
+      "MG": 545089898.62,
+      "PA": 0,
+      "PB": 47798300,
+      "PR": 387789888.97,
+      "PE": 222151990,
+      "PI": 0,
+      "RJ": 529109115,
+      "RN": 0,
+      "RS": 195651524.4,
+      "RO": 41358282.09,
+      "RR": 10013157,
+      "SC": 118414787.75,
+      "SP": 2175406558.84,
+      "SE": 18189107.31,
+      "TO": 0
+    },
+    "ufsSelecionados": {
+      "AC": 68400000,
+      "AL": 25650000,
+      "AP": 0,
+      "AM": 70540350,
+      "BA": 279777985.6,
+      "CE": 121600000,
+      "DF": 618034276.79,
+      "ES": 253241500,
+      "GO": 493369676.66,
+      "MA": 22467500,
+      "MT": 66880000,
+      "MS": 0,
+      "MG": 994459833.5,
+      "PA": 0,
+      "PB": 79190050,
+      "PR": 581170843.62,
+      "PE": 235942190,
+      "PI": 0,
+      "RJ": 1006644263.25,
+      "RN": 0,
+      "RS": 522094790,
+      "RO": 47025000,
+      "RR": 12226500,
+      "SC": 129945662.75,
+      "SP": 2613535469.05,
+      "SE": 210621107.31,
+      "TO": 0
+    },
+    "entreguesRegioes": [
+      {
+        "nome": "Norte",
+        "total": 203,
+        "eletricos": 0,
+        "euro6": 203,
+        "trilhos": 0
+      },
+      {
+        "nome": "Nordeste",
+        "total": 688,
+        "eletricos": 0,
+        "euro6": 688,
+        "trilhos": 0
+      },
+      {
+        "nome": "Centro-Oeste",
+        "total": 470,
+        "eletricos": 0,
+        "euro6": 470,
+        "trilhos": 0
+      },
+      {
+        "nome": "Sudeste",
+        "total": 2674,
+        "eletricos": 198,
+        "euro6": 2476,
+        "trilhos": 0
+      },
+      {
+        "nome": "Sul",
+        "total": 488,
+        "eletricos": 0,
+        "euro6": 488,
+        "trilhos": 0
+      }
+    ],
+    "projetos": {
+      "selecionados": {
+        "propostas": 298,
+        "veiculos": 9073,
+        "investimento": 8452816998.53
+      },
+      "contratados": {
+        "propostas": 235,
+        "veiculos": 5977,
+        "investimento": 5468814894.11
+      },
+      "status": {
+        "contratados": {
+          "qtd": 235,
+          "veiculos": 5977,
+          "valor": 6746784330.32
+        },
+        "emPreparacao": {
+          "qtd": 49,
+          "veiculos": 2509,
+          "valor": 1233136051.41
+        },
+        "aCancelar": {
+          "qtd": 14,
+          "veiculos": 587,
+          "valor": 472896616.8
+        },
+        "cancelados": {
+          "qtd": 0,
+          "veiculos": 0,
+          "valor": 0
+        }
+      },
+      "frentePublico": {
+        "propostas": 84,
+        "investimento": 12264038788.67
+      },
+      "frentePrivado": {
+        "propostas": 298,
+        "investimento": 8452816998.53
+      }
+    },
+    "meta2026": {
+      "meta": 5000,
+      "realizado": 3070,
+      "percentual": 0.614
+    }
+  },
+  "_comparativo": {
+    "dataAnterior": "2026-11-23T14:30:31-03:00",
+    "dataAtual": "2026-12-16T16:06:38-03:00",
+    "metricas": [
+      {
+        "rotulo": "Propostas contratadas",
+        "formato": "int",
+        "anterior": 244,
+        "atual": 254
+      },
+      {
+        "rotulo": "Veículos contratados",
+        "formato": "int",
+        "anterior": 7549,
+        "atual": 7726
+      },
+      {
+        "rotulo": "Veículos entregues",
+        "formato": "int",
+        "anterior": 5027,
+        "atual": 5322
+      },
+      {
+        "rotulo": "Investimento contratado",
+        "formato": "moeda",
+        "anterior": 9119977479.52,
+        "atual": 9281444495.32
+      },
+      {
+        "rotulo": "Propostas selecionadas",
+        "formato": "int",
+        "anterior": 372,
+        "atual": 382
+      },
+      {
+        "rotulo": "Veículos selecionados",
+        "formato": "int",
+        "anterior": 15368,
+        "atual": 15551
+      },
+      {
+        "rotulo": "Investimento selecionado",
+        "formato": "moeda",
+        "anterior": 20556507546.49,
+        "atual": 20716855787.2
+      },
+      {
+        "rotulo": "Meta 2026 (veículos)",
+        "formato": "int",
+        "anterior": 3467,
+        "atual": 3650
+      }
+    ],
+    "destaques": [
+      "Foram registradas 10 novas contratações — 10 na Refrota Privado, somando 177 veículos e R$ 0,16 bilhão em investimento.",
+      "Foram entregues 295 veículos no período, elevando o total de entregas de 5.027 para 5.322.",
+      "Entraram 10 novas propostas selecionadas, elevando o investimento selecionado em R$ 0,16 bilhão.",
+      "A Meta 2026 avançou de 3.467 para 3.650 veículos selecionados (73,0% da meta de 5.000).",
+      "A participação de ônibus elétricos na frota contratada recuou de 13,9% para 13,6%."
+    ]
+  }
 }
