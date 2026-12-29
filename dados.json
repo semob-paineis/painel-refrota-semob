@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "gerado_em": "2026-12-16T16:06:38-03:00",
-    "planilha_origem": "Dados_Refrota_Contratações_16122026.xlsx",
+    "gerado_em": "2026-12-29T09:22:59-03:00",
+    "planilha_origem": "Dados_Refrota_Contratações_29122026.xlsx",
     "gerado_por": "gerar_dados.py",
     "versao_estrutura": 2
   },
@@ -15,7 +15,7 @@
     },
     "veiculosSelecionados": {
       "eletricos": 3129,
-      "euro6": 12375,
+      "euro6": 12801,
       "trilhos": 47
     },
     "veiculosEntregues": {
@@ -102,15 +102,15 @@
       },
       {
         "nome": "Sudeste",
-        "propostas": 197,
-        "veiculos": 7465,
-        "investimento": 9973217198.33
+        "propostas": 204,
+        "veiculos": 7885,
+        "investimento": 10293905221.8
       },
       {
         "nome": "Sul",
-        "propostas": 89,
-        "veiculos": 2170,
-        "investimento": 3306975806.37
+        "propostas": 90,
+        "veiculos": 2176,
+        "investimento": 3314381955.02
       }
     ],
     "anosSelecionados": [
@@ -134,9 +134,9 @@
       },
       {
         "ano": 2026,
-        "propostas": 112,
-        "veiculos": 3650,
-        "investimento": 3982930629.21
+        "propostas": 120,
+        "veiculos": 4076,
+        "investimento": 4311024801.33
       }
     ],
     "ufsContratados": {
@@ -176,7 +176,7 @@
       "BA": 2363765985.6,
       "CE": 341600000,
       "DF": 618034276.79,
-      "ES": 403241500,
+      "ES": 463281500,
       "GO": 573489676.66,
       "MA": 22467500,
       "MT": 105380000,
@@ -184,16 +184,16 @@
       "MG": 2239076650.5,
       "PA": 632879223.52,
       "PB": 331603105.01,
-      "PR": 1342232782.62,
+      "PR": 1349638931.27,
       "PE": 695942190,
       "PI": 287485413.21,
-      "RJ": 3058615187,
+      "RJ": 3290763210.47,
       "RN": 0,
       "RS": 1606374361,
       "RO": 47025000,
       "RR": 12226500,
       "SC": 358368662.75,
-      "SP": 4272283860.83,
+      "SP": 4300783860.83,
       "SE": 341961107.31,
       "TO": 191108000
     },
@@ -236,9 +236,9 @@
     ],
     "projetos": {
       "selecionados": {
-        "propostas": 382,
-        "veiculos": 15551,
-        "investimento": 20716855787.2
+        "propostas": 390,
+        "veiculos": 15977,
+        "investimento": 21044949959.32
       },
       "contratados": {
         "propostas": 254,
@@ -252,9 +252,9 @@
           "valor": 10583145279.53
         },
         "emPreparacao": {
-          "qtd": 57,
-          "veiculos": 3131,
-          "valor": 2513476051.41
+          "qtd": 65,
+          "veiculos": 3557,
+          "valor": 2841570223.53
         },
         "aCancelar": {
           "qtd": 24,
@@ -268,18 +268,18 @@
         }
       },
       "frentePublico": {
-        "propostas": 84,
-        "investimento": 12264038788.67
+        "propostas": 85,
+        "investimento": 12451134487.14
       },
       "frentePrivado": {
-        "propostas": 298,
-        "investimento": 8452816998.53
+        "propostas": 305,
+        "investimento": 8593815472.18
       }
     },
     "meta2026": {
       "meta": 5000,
-      "realizado": 3650,
-      "percentual": 0.73
+      "realizado": 4076,
+      "percentual": 0.8152
     }
   },
   "publico": {
@@ -292,7 +292,7 @@
     },
     "veiculosSelecionados": {
       "eletricos": 2412,
-      "euro6": 4019,
+      "euro6": 4287,
       "trilhos": 47
     },
     "veiculosEntregues": {
@@ -379,9 +379,9 @@
       },
       {
         "nome": "Sudeste",
-        "propostas": 31,
-        "veiculos": 2549,
-        "investimento": 5105336132.53
+        "propostas": 32,
+        "veiculos": 2817,
+        "investimento": 5292431831
       },
       {
         "nome": "Sul",
@@ -411,9 +411,9 @@
       },
       {
         "ano": 2026,
-        "propostas": 5,
-        "veiculos": 580,
-        "investimento": 675000000
+        "propostas": 6,
+        "veiculos": 848,
+        "investimento": 862095698.47
       }
     ],
     "ufsContratados": {
@@ -464,7 +464,7 @@
       "PR": 761061939,
       "PE": 460000000,
       "PI": 287485413.21,
-      "RJ": 2051970923.75,
+      "RJ": 2239066622.22,
       "RN": 0,
       "RS": 1084279571,
       "RO": 0,
@@ -513,9 +513,9 @@
     ],
     "projetos": {
       "selecionados": {
-        "propostas": 84,
-        "veiculos": 6478,
-        "investimento": 12264038788.67
+        "propostas": 85,
+        "veiculos": 6746,
+        "investimento": 12451134487.14
       },
       "contratados": {
         "propostas": 19,
@@ -529,9 +529,9 @@
           "valor": 3836360949.21
         },
         "emPreparacao": {
-          "qtd": 8,
-          "veiculos": 622,
-          "valor": 1280340000
+          "qtd": 9,
+          "veiculos": 890,
+          "valor": 1467435698.47
         },
         "aCancelar": {
           "qtd": 10,
@@ -545,18 +545,18 @@
         }
       },
       "frentePublico": {
-        "propostas": 84,
-        "investimento": 12264038788.67
+        "propostas": 85,
+        "investimento": 12451134487.14
       },
       "frentePrivado": {
-        "propostas": 298,
-        "investimento": 8452816998.53
+        "propostas": 305,
+        "investimento": 8593815472.18
       }
     },
     "meta2026": {
       "meta": 5000,
-      "realizado": 580,
-      "percentual": 0.116
+      "realizado": 848,
+      "percentual": 0.1696
     }
   },
   "privado": {
@@ -569,7 +569,7 @@
     },
     "veiculosSelecionados": {
       "eletricos": 717,
-      "euro6": 8356,
+      "euro6": 8514,
       "trilhos": 0
     },
     "veiculosEntregues": {
@@ -656,15 +656,15 @@
       },
       {
         "nome": "Sudeste",
-        "propostas": 166,
-        "veiculos": 4916,
-        "investimento": 4867881065.8
+        "propostas": 172,
+        "veiculos": 5068,
+        "investimento": 5001473390.8
       },
       {
         "nome": "Sul",
-        "propostas": 74,
-        "veiculos": 1261,
-        "investimento": 1233211296.37
+        "propostas": 75,
+        "veiculos": 1267,
+        "investimento": 1240617445.02
       }
     ],
     "anosSelecionados": [
@@ -688,9 +688,9 @@
       },
       {
         "ano": 2026,
-        "propostas": 107,
-        "veiculos": 3070,
-        "investimento": 3307930629.21
+        "propostas": 114,
+        "veiculos": 3228,
+        "investimento": 3448929102.86
       }
     ],
     "ufsContratados": {
@@ -730,7 +730,7 @@
       "BA": 279777985.6,
       "CE": 121600000,
       "DF": 618034276.79,
-      "ES": 253241500,
+      "ES": 313281500,
       "GO": 493369676.66,
       "MA": 22467500,
       "MT": 66880000,
@@ -738,16 +738,16 @@
       "MG": 994459833.5,
       "PA": 0,
       "PB": 79190050,
-      "PR": 581170843.62,
+      "PR": 588576992.27,
       "PE": 235942190,
       "PI": 0,
-      "RJ": 1006644263.25,
+      "RJ": 1051696588.25,
       "RN": 0,
       "RS": 522094790,
       "RO": 47025000,
       "RR": 12226500,
       "SC": 129945662.75,
-      "SP": 2613535469.05,
+      "SP": 2642035469.05,
       "SE": 210621107.31,
       "TO": 0
     },
@@ -790,9 +790,9 @@
     ],
     "projetos": {
       "selecionados": {
-        "propostas": 298,
-        "veiculos": 9073,
-        "investimento": 8452816998.53
+        "propostas": 305,
+        "veiculos": 9231,
+        "investimento": 8593815472.18
       },
       "contratados": {
         "propostas": 235,
@@ -806,9 +806,9 @@
           "valor": 6746784330.32
         },
         "emPreparacao": {
-          "qtd": 49,
-          "veiculos": 2509,
-          "valor": 1233136051.41
+          "qtd": 56,
+          "veiculos": 2667,
+          "valor": 1374134525.06
         },
         "aCancelar": {
           "qtd": 14,
@@ -822,23 +822,23 @@
         }
       },
       "frentePublico": {
-        "propostas": 84,
-        "investimento": 12264038788.67
+        "propostas": 85,
+        "investimento": 12451134487.14
       },
       "frentePrivado": {
-        "propostas": 298,
-        "investimento": 8452816998.53
+        "propostas": 305,
+        "investimento": 8593815472.18
       }
     },
     "meta2026": {
       "meta": 5000,
-      "realizado": 3070,
-      "percentual": 0.614
+      "realizado": 3228,
+      "percentual": 0.6456
     }
   },
   "_comparativo": {
     "dataAnterior": "2026-11-23T14:30:31-03:00",
-    "dataAtual": "2026-12-16T16:06:38-03:00",
+    "dataAtual": "2026-12-29T09:22:59-03:00",
     "metricas": [
       {
         "rotulo": "Propostas contratadas",
@@ -868,32 +868,32 @@
         "rotulo": "Propostas selecionadas",
         "formato": "int",
         "anterior": 372,
-        "atual": 382
+        "atual": 390
       },
       {
         "rotulo": "Veículos selecionados",
         "formato": "int",
         "anterior": 15368,
-        "atual": 15551
+        "atual": 15977
       },
       {
         "rotulo": "Investimento selecionado",
         "formato": "moeda",
         "anterior": 20556507546.49,
-        "atual": 20716855787.2
+        "atual": 21044949959.32
       },
       {
         "rotulo": "Meta 2026 (veículos)",
         "formato": "int",
         "anterior": 3467,
-        "atual": 3650
+        "atual": 4076
       }
     ],
     "destaques": [
       "Foram registradas 10 novas contratações — 10 na Refrota Privado, somando 177 veículos e R$ 0,16 bilhão em investimento.",
       "Foram entregues 295 veículos no período, elevando o total de entregas de 5.027 para 5.322.",
-      "Entraram 10 novas propostas selecionadas, elevando o investimento selecionado em R$ 0,16 bilhão.",
-      "A Meta 2026 avançou de 3.467 para 3.650 veículos selecionados (73,0% da meta de 5.000).",
+      "Entraram 18 novas propostas selecionadas, elevando o investimento selecionado em R$ 0,49 bilhão.",
+      "A Meta 2026 avançou de 3.467 para 4.076 veículos selecionados (81,5% da meta de 5.000).",
       "A participação de ônibus elétricos na frota contratada recuou de 13,9% para 13,6%."
     ]
   }
